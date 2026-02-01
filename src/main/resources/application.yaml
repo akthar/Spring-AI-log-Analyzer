@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: springbootllm
+  ai:
+    google:
+      genai:
+        api-key: 
+        model: gemini-3-flash-preview

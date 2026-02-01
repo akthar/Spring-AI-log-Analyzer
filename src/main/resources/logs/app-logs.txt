@@ -1,0 +1,11 @@
+2026-02-01 18:45:12 INFO  [webserver] [host=app01] User login successful: user=akthar ip=192.168.1.45
+2026-02-01 18:45:15 INFO  [database] [host=db01] Connection established to database 'users'
+2026-02-01 18:45:18 ERROR [webserver] [host=app01] Failed to load resource: /api/data status=500
+2026-02-01 18:45:20 INFO  [scheduler] [host=app02] Scheduled job 'daily_backup' started
+2026-02-01 18:45:25 ERROR [database] [host=db01] Query timeout exceeded for request id=12345
+2026-02-01 18:45:30 INFO  [auth] [host=app01] Password reset requested for user=john_doe
+2026-02-01 18:45:35 ERROR [auth] [host=app01] Invalid token provided for password reset user=john_doe
+2026-02-01 18:45:40 INFO  [webserver] [host=app02] API request processed successfully endpoint=/api/status
+2026-02-01 18:45:45 ERROR [scheduler] [host=app02] Job 'daily_backup' failed due to insufficient disk space
+2026-02-01 18:45:50 INFO  [system] [host=app01] Health check passed for all services
+ERROR [scheduler] [host=app09] Job 'weekly_backup' failed due to insufficient disk space 2026-02-01 19:45:55
